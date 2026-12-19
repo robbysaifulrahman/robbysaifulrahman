@@ -55,7 +55,7 @@ Website services and a rental website catalogue for local businesses in Lebak, I
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=ts,js,php,python,bash,react,nextjs,tailwind,vite,threejs,nodejs,express,fastapi,laravel,postgres,mysql,redis,supabase,linux,docker,git,nginx,cloudflare,vscode,html,css,github,sqlite,vercel,ubuntu,windows,kali&perline=16" alt="TypeScript, JavaScript, PHP, Python, Bash, React, Next.js, Tailwind CSS, Vite, Three.js, Node.js, Express, FastAPI, Laravel, PostgreSQL, MySQL, Redis, Supabase, Linux, Docker, Git, Nginx, Cloudflare, VS Code, HTML, CSS, GitHub, SQLite, Vercel, Ubuntu, Windows, Kali Linux" width="100%" />
+<img src="https://skillicons.dev/icons?i=ts,js,php,python,bash,react,nextjs,tailwind,vite,threejs,nodejs,express,fastapi,laravel,postgres,mysql,redis,supabase,linux,docker,git,nginx,cloudflare,vscode,html,css,github,sqlite,vercel,ubuntu,windows,kali&perline=8" alt="TypeScript, JavaScript, PHP, Python, Bash, React, Next.js, Tailwind CSS, Vite, Three.js, Node.js, Express, FastAPI, Laravel, PostgreSQL, MySQL, Redis, Supabase, Linux, Docker, Git, Nginx, Cloudflare, VS Code, HTML, CSS, GitHub, SQLite, Vercel, Ubuntu, Windows, Kali Linux" />
 
 </div>
 

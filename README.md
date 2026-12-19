@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f766e,100:111827&height=180&section=header&text=Robby%20Saiful%20Rahman&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Software%20Developer%20%C2%B7%20Web%20Enthusiast%20%C2%B7%20Linux%20User&descAlignY=58&descSize=16" alt="Robby Saiful Rahman banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f766e,100:111827&height=180&section=header&text=Robby%20Saiful%20Rahman&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Software%20Developer%20%C2%B7%20IT%20Security%20%C2%B7%20Linux%20User&descAlignY=58&descSize=16" alt="Robby Saiful Rahman banner" />
 
 <br>
 
@@ -16,7 +16,7 @@
 
 ## About Me
 
-Software developer from Indonesia working in IT. I build web applications and desktop tools that solve real problems for small businesses and creators, with a focus on full stack development, Electron apps, and content workflow automation.
+Software developer from Indonesia working in IT. I build web applications and desktop tools that solve real problems for small businesses and creators, with a focus on full stack development, Electron apps, and content workflow automation. I also work on IT security, hardening websites and servers, access control, and safe account practices for small businesses.
 
 ## Experience
 
@@ -24,6 +24,7 @@ Software developer from Indonesia working in IT. I build web applications and de
 - **Developer, WebRent**: rental website catalogue for local businesses, category demos, pricing, and client onboarding flow.
 - **Desktop and automation tools**: KumpulMuse, an Electron app coordinating several Muse accounts with a kanban board and MCP plugins, plus Android sync.
 - **Content workflow automation**: automated video production pipelines for educational and affiliate content, from scripting to scheduling.
+- **IT Security, banking company**: website and server hardening, account and access security, phishing awareness, and safe deployment practices.
 
 ## Featured Projects
 

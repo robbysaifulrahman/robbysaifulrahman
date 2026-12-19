@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-label="Karakter perempuan chibi profesional melambai">
+  <style>
+    .kepala {
+      transform-box: fill-box;
+      transform-origin: 50% 92%;
+      animation: goyang 3.2s ease-in-out infinite;
+    }
+    .tangan-kanan {
+      transform-box: fill-box;
+      transform-origin: 12% 88%;
+      animation: lambai 1.15s ease-in-out infinite;
+    }
+    .mata {
+      transform-box: fill-box;
+      transform-origin: 50% 50%;
+      animation: kedip 4.2s ease-in-out infinite;
+    }
+    .badan {
+      animation: napas 3.2s ease-in-out infinite;
+    }
+    @keyframes goyang {
+      0%, 100% { transform: rotate(-2.4deg); }
+      50% { transform: rotate(2.4deg); }
+    }
+    @keyframes lambai {
+      0%, 100% { transform: rotate(-9deg); }
+      50% { transform: rotate(16deg); }
+    }
+    @keyframes kedip {
+      0%, 91%, 100% { transform: scaleY(1); }
+      94%, 96% { transform: scaleY(0.08); }
+    }
+    @keyframes napas {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-1.6px); }
+    }
+  </style>
+
+  <!-- bayangan lantai -->
+  <ellipse cx="100" cy="188" rx="42" ry="7" fill="#0f766e" opacity="0.16"/>
+
+  <g class="badan">
+    <!-- kaki -->
+    <rect x="84" y="158" width="11" height="22" rx="5.5" fill="#f6c9a0"/>
+    <rect x="105" y="158" width="11" height="22" rx="5.5" fill="#f6c9a0"/>
+    <!-- sepatu -->
+    <path d="M78 180 q0-6 8-6 h8 q7 0 7 6 q0 4-5 4 h-13 q-5 0-5-4z" fill="#111827"/>
+    <path d="M99 180 q0-6 8-6 h8 q7 0 7 6 q0 4-5 4 h-13 q-5 0-5-4z" fill="#111827"/>
+
+    <!-- lengan kiri turun -->
+    <path d="M72 118 q-14 8-13 26 q1 7 8 6 q6-1 7-8 l4-18z" fill="#0f766e"/>
+    <circle cx="65" cy="150" r="7" fill="#f6c9a0"/>
+
+    <!-- rok -->
+    <path d="M74 138 h52 l8 28 q1 6-6 6 h-56 q-7 0-6-6z" fill="#134e4a"/>
+    <path d="M74 138 h52 l2 8 h-56z" fill="#0f766e" opacity="0.55"/>
+
+    <!-- blazer -->
+    <path d="M70 104 q0-12 14-14 h32 q14 2 14 14 l4 38 q1 8-7 8 h-54 q-8 0-7-8z" fill="#0f766e"/>
+    <!-- kemeja -->
+    <path d="M88 90 h24 l-5 34 q-1 6-7 6 q-6 0-7-6z" fill="#ffffff"/>
+    <!-- kerah blazer -->
+    <path d="M88 90 l12 18 l-14 6 l-4-20z" fill="#115e59"/>
+    <path d="M112 90 l-12 18 l14 6 l4-20z" fill="#115e59"/>
+    <!-- dasi pita kecil -->
+    <path d="M100 104 l-9-6 q-4 6 0 12z" fill="#f59e0b"/>
+    <path d="M100 104 l9-6 q4 6 0 12z" fill="#f59e0b"/>
+    <circle cx="100" cy="104" r="3.4" fill="#d97706"/>
+    <!-- kancing -->
+    <circle cx="100" cy="132" r="2.6" fill="#f59e0b"/>
+    <circle cx="100" cy="142" r="2.6" fill="#f59e0b"/>
+
+    <!-- lengan kanan melambai -->
+    <g class="tangan-kanan">
+      <path d="M126 104 q16-6 22-26 q2-7 9-5 q6 2 4 9 q-6 24-24 34z" fill="#0f766e"/>
+      <path d="M150 66 l-4-9 M157 63 l-1-10 M164 64 l3-9 M170 69 l7-6" fill="none" stroke="#f6c9a0" stroke-width="5.5" stroke-linecap="round"/>
+      <circle cx="158" cy="70" r="9.5" fill="#f6c9a0"/>
+    </g>
+
+    <!-- leher -->
+    <rect x="93" y="80" width="14" height="14" rx="5" fill="#f0b98c"/>
+
+    <!-- kepala -->
+    <g class="kepala">
+      <!-- rambut belakang -->
+      <path d="M100 8 q44 0 46 44 q1 30-10 44 q-4 5-10 2 q4-20 2-34 h-56 q-2 14 2 34 q-6 3-10-2 q-11-14-10-44 q2-44 46-44z" fill="#3b2314"/>
+      <!-- wajah -->
+      <ellipse cx="100" cy="52" rx="34" ry="32" fill="#f6c9a0"/>
+      <!-- telinga -->
+      <circle cx="66" cy="56" r="6" fill="#f6c9a0"/>
+      <circle cx="134" cy="56" r="6" fill="#f6c9a0"/>
+      <!-- poni -->
+      <path d="M64 50 q-2-40 36-42 q38 2 36 42 q-8-16-20-18 q4 8 2 12 q-8-12-20-12 q-22 0-34 18z" fill="#3b2314"/>
+      <path d="M78 22 q10-8 24-7" fill="none" stroke="#5b3a22" stroke-width="4" stroke-linecap="round"/>
+      <!-- jepit rambut -->
+      <circle cx="128" cy="30" r="5" fill="#f59e0b"/>
+      <circle cx="128" cy="30" r="2" fill="#fff7ed"/>
+      <!-- alis -->
+      <path d="M78 50 q6-4 12-1" fill="none" stroke="#3b2314" stroke-width="2.6" stroke-linecap="round"/>
+      <path d="M110 49 q6-3 12 1" fill="none" stroke="#3b2314" stroke-width="2.6" stroke-linecap="round"/>
+      <!-- mata -->
+      <g class="mata">
+        <ellipse cx="85" cy="58" rx="4.6" ry="6.4" fill="#1f2937"/>
+        <ellipse cx="115" cy="58" rx="4.6" ry="6.4" fill="#1f2937"/>
+        <circle cx="86.6" cy="55.4" r="1.7" fill="#ffffff"/>
+        <circle cx="116.6" cy="55.4" r="1.7" fill="#ffffff"/>
+      </g>
+      <!-- bulu mata -->
+      <path d="M79 54 l-4-3 M121 54 l4-3" stroke="#1f2937" stroke-width="2.4" stroke-linecap="round"/>
+      <!-- hidung dan mulut -->
+      <path d="M100 62 q2 3 0 5" fill="none" stroke="#d99a68" stroke-width="2.2" stroke-linecap="round"/>
+      <path d="M91 72 q9 8 18 0 q-2 9-9 9 q-7 0-9-9z" fill="#b45309"/>
+      <path d="M94 76 q6 4 12 0 q-2 5-6 5 q-4 0-6-5z" fill="#fda4af"/>
+      <!-- pipi -->
+      <ellipse cx="79" cy="69" rx="6.4" ry="3.8" fill="#fb923c" opacity="0.45"/>
+      <ellipse cx="121" cy="69" rx="6.4" ry="3.8" fill="#fb923c" opacity="0.45"/>
+    </g>
+  </g>
+</svg>

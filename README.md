@@ -63,6 +63,18 @@ Website services and a rental website catalogue for local businesses in Lebak, I
 
 </div>
 
+## Security Tools
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=kali,linux,cloudflare,nginx,docker" alt="Kali Linux, Linux, Cloudflare, Nginx, Docker" />
+
+Wireshark · Burp Suite · Nmap · OWASP ZAP · Metasploit · Fail2ban · UFW · ModSecurity
+
+SIEM: Wazuh · Splunk · ELK Stack · Graylog
+
+</div>
+
 ## GitHub Activity
 
 <div align="center">

@@ -29,7 +29,6 @@ I build web applications and tools that solve real problems for small businesses
 
 - **KumpulMuse**: desktop app that brings several Muse accounts together in one team chat, with a kanban board, MCP plugins, and Android sync. Built with Electron, JavaScript, and Kotlin.
 - **MikailaDigi and WebRent**: website services and a rental website catalogue for local businesses in Lebak, Indonesia.
-- **KlikAman**: digital safety education content for Indonesian families, produced with an automated video pipeline.
 
 ## Tech Stack
 

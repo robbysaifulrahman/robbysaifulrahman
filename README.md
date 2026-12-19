@@ -61,12 +61,6 @@ Website services and a rental website catalogue for local businesses in Lebak, I
 
 <img src="https://skillicons.dev/icons?i=linux,docker,git,nginx,cloudflare,vscode" alt="Linux, Docker, Git, Nginx, Cloudflare, VS Code" />
 
-</div>
-
-## Security Tools
-
-<div align="center">
-
 <img src="https://skillicons.dev/icons?i=kali" alt="Kali Linux" />
 
 <img src="https://img.shields.io/badge/Wireshark-111827?style=for-the-badge" alt="Wireshark" /> <img src="https://img.shields.io/badge/Burp%20Suite-111827?style=for-the-badge" alt="Burp Suite" /> <img src="https://img.shields.io/badge/Nmap-111827?style=for-the-badge" alt="Nmap" /> <img src="https://img.shields.io/badge/OWASP%20ZAP-111827?style=for-the-badge" alt="OWASP ZAP" /> <img src="https://img.shields.io/badge/Metasploit-111827?style=for-the-badge" alt="Metasploit" /> <img src="https://img.shields.io/badge/Fail2ban-111827?style=for-the-badge" alt="Fail2ban" /> <img src="https://img.shields.io/badge/UFW-111827?style=for-the-badge" alt="UFW" /> <img src="https://img.shields.io/badge/ModSecurity-111827?style=for-the-badge" alt="ModSecurity" />

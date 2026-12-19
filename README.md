@@ -18,6 +18,13 @@
 
 Software developer from Indonesia working in IT. I build web applications and desktop tools that solve real problems for small businesses and creators, with a focus on full stack development, Electron apps, and content workflow automation.
 
+## Experience
+
+- **IT Division, PT MikailaDigi Teknologi Indonesia**: building and maintaining website services for local businesses in Lebak, including company profiles and the WebRent rental website catalogue.
+- **Developer, WebRent**: rental website catalogue for local businesses, category demos, pricing, and client onboarding flow.
+- **Desktop and automation tools**: KumpulMuse, an Electron app coordinating several Muse accounts with a kanban board and MCP plugins, plus Android sync.
+- **Content workflow automation**: automated video production pipelines for educational and affiliate content, from scripting to scheduling.
+
 ## Featured Projects
 
 <table>

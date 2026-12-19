@@ -1,6 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f766e,100:111827&height=180&section=header&text=Robby%20Saiful%20Rahman&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Developer%20%C2%B7%20Web%20Enthusiast%20%C2%B7%20Linux%20User&descAlignY=58&descSize=16" alt="Robby Saiful Rahman banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f766e,100:111827&height=180&section=header&text=Robby%20Saiful%20Rahman&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Software%20Developer%20%C2%B7%20Web%20Enthusiast%20%C2%B7%20Linux%20User&descAlignY=58&descSize=16" alt="Robby Saiful Rahman banner" />
+
+<br>
 
 <a href="https://www.linkedin.com/in/robbysaifulrahman/">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
@@ -57,7 +59,7 @@ Website services and a rental website catalogue for local businesses in Lebak, I
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=robbysaifulrahman&theme=github-compact&hide_border=true&area=true" alt="GitHub activity graph" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=robbysaifulrahman&theme=github_dark" alt="GitHub activity graph" />
 
 </div>
 

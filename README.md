@@ -1,69 +1,70 @@
 <div align="center">
 
-# Hi there, I'm Robby Saiful Rahman
-
-**Software Developer · Web Enthusiast · Linux User**
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f766e,100:111827&height=180&section=header&text=Robby%20Saiful%20Rahman&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Developer%20%C2%B7%20Web%20Enthusiast%20%C2%B7%20Linux%20User&descAlignY=58&descSize=16" alt="Robby Saiful Rahman banner" />
 
 <a href="https://www.linkedin.com/in/robbysaifulrahman/">
-  <img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
 <a href="https://www.instagram.com/rbysflrhmn/">
-  <img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
 </a>
+<img src="https://komarev.com/ghpvc/?username=robbysaifulrahman&style=for-the-badge&color=0f766e" alt="Profile views" />
 
 </div>
 
 ## About Me
 
-Hi, I'm Robby, a software developer from Indonesia working in IT.
-
-I build web applications and tools that solve real problems for small businesses and creators. My current focus is full stack web development, desktop apps with Electron, and automation for content workflows.
-
-- Web Development
-- Backend Engineering
-- Linux and self hosted services
-- Cloud infrastructure
-- Cybersecurity fundamentals
+Software developer from Indonesia working in IT. I build web applications and desktop tools that solve real problems for small businesses and creators, with a focus on full stack development, Electron apps, and content workflow automation.
 
 ## Featured Projects
 
-- **KumpulMuse**: desktop app that brings several Muse accounts together in one team chat, with a kanban board, MCP plugins, and Android sync. Built with Electron, JavaScript, and Kotlin.
-- **MikailaDigi and WebRent**: website services and a rental website catalogue for local businesses in Lebak, Indonesia.
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### KumpulMuse
+
+Desktop app that brings several Muse accounts together in one team chat, with a kanban board, MCP plugins, and Android sync.
+
+`Electron` `JavaScript` `Kotlin` `MCP`
+
+</td>
+<td width="50%" valign="top">
+
+### MikailaDigi and WebRent
+
+Website services and a rental website catalogue for local businesses in Lebak, Indonesia.
+
+`Next.js` `React` `Tailwind CSS`
+
+</td>
+</tr>
+</table>
 
 ## Tech Stack
 
-### Languages
+<div align="center">
 
-<p align="left">
-<img src="https://skillicons.dev/icons?i=ts,js,php,python,bash" alt="TypeScript, JavaScript, PHP, Python, Bash" />
-</p>
+<img src="https://skillicons.dev/icons?i=ts,js,php,python,bash,react,nextjs,tailwind,vite,threejs" alt="TypeScript, JavaScript, PHP, Python, Bash, React, Next.js, Tailwind CSS, Vite, Three.js" />
 
-### Frontend
+<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,laravel,postgres,mysql,redis,supabase" alt="Node.js, Express, FastAPI, Laravel, PostgreSQL, MySQL, Redis, Supabase" />
 
-<p align="left">
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,vite,threejs" alt="React, Next.js, Tailwind CSS, Vite, Three.js" />
-</p>
-
-### Backend
-
-<p align="left">
-<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,laravel" alt="Node.js, Express, FastAPI, Laravel" />
-</p>
-
-### Database
-
-<p align="left">
-<img src="https://skillicons.dev/icons?i=postgres,mysql,redis,supabase" alt="PostgreSQL, MySQL, Redis, Supabase" />
-</p>
-
-### DevOps and Tools
-
-<p align="left">
 <img src="https://skillicons.dev/icons?i=linux,docker,git,nginx,cloudflare,vscode" alt="Linux, Docker, Git, Nginx, Cloudflare, VS Code" />
-</p>
+
+</div>
+
+## GitHub Activity
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=robbysaifulrahman&theme=github-compact&hide_border=true&area=true" alt="GitHub activity graph" />
+
+</div>
 
 <div align="center">
 
 *"Stay curious, keep learning, and enjoy the journey."*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,100:0f766e&height=90&section=footer" alt="" />
 
 </div>

@@ -22,9 +22,9 @@ Software developer from Indonesia working in IT. I build web applications and de
 
 - **IT Division, PT MikailaDigi Teknologi Indonesia**: building and maintaining website services for local businesses in Lebak, including company profiles and the WebRent rental website catalogue.
 - **Developer, WebRent**: rental website catalogue for local businesses, category demos, pricing, and client onboarding flow.
+- **IT Security, banking company**: website and server hardening, account and access security, phishing awareness, and safe deployment practices.
 - **Desktop and automation tools**: KumpulMuse, an Electron app coordinating several Muse accounts with a kanban board and MCP plugins, plus Android sync.
 - **Content workflow automation**: automated video production pipelines for educational and affiliate content, from scripting to scheduling.
-- **IT Security, banking company**: website and server hardening, account and access security, phishing awareness, and safe deployment practices.
 
 ## Featured Projects
 
@@ -67,11 +67,11 @@ Website services and a rental website catalogue for local businesses in Lebak, I
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=kali,linux,cloudflare,nginx,docker" alt="Kali Linux, Linux, Cloudflare, Nginx, Docker" />
+<img src="https://skillicons.dev/icons?i=kali" alt="Kali Linux" />
 
-Wireshark · Burp Suite · Nmap · OWASP ZAP · Metasploit · Fail2ban · UFW · ModSecurity
+<img src="https://img.shields.io/badge/Wireshark-111827?style=for-the-badge" alt="Wireshark" /> <img src="https://img.shields.io/badge/Burp%20Suite-111827?style=for-the-badge" alt="Burp Suite" /> <img src="https://img.shields.io/badge/Nmap-111827?style=for-the-badge" alt="Nmap" /> <img src="https://img.shields.io/badge/OWASP%20ZAP-111827?style=for-the-badge" alt="OWASP ZAP" /> <img src="https://img.shields.io/badge/Metasploit-111827?style=for-the-badge" alt="Metasploit" /> <img src="https://img.shields.io/badge/Fail2ban-111827?style=for-the-badge" alt="Fail2ban" /> <img src="https://img.shields.io/badge/UFW-111827?style=for-the-badge" alt="UFW" /> <img src="https://img.shields.io/badge/ModSecurity-111827?style=for-the-badge" alt="ModSecurity" />
 
-SIEM: Wazuh · Splunk · ELK Stack · Graylog
+SIEM: <img src="https://img.shields.io/badge/Wazuh-111827?style=for-the-badge" alt="Wazuh" /> <img src="https://img.shields.io/badge/Splunk-111827?style=for-the-badge" alt="Splunk" /> <img src="https://img.shields.io/badge/ELK%20Stack-111827?style=for-the-badge" alt="ELK Stack" /> <img src="https://img.shields.io/badge/Graylog-111827?style=for-the-badge" alt="Graylog" />
 
 </div>
 

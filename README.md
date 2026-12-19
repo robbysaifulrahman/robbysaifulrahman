@@ -1,19 +1,8 @@
-<table>
-<tr>
-<td valign="middle">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f766e,100:111827&height=180&section=header&text=Robby%20Saiful%20Rahman&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Software%20Developer%20%C2%B7%20IT%20Security%20%C2%B7%20Linux%20User&descAlignY=58&descSize=16" alt="Robby Saiful Rahman banner" width="100%" />
-
-</td>
-<td width="140" align="right" valign="middle">
-
-<img src="./karakter.svg" alt="Animated character" width="140" />
-
-</td>
-</tr>
-</table>
-
 <div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f766e,100:111827&height=180&section=header&text=Robby%20Saiful%20Rahman&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Software%20Developer%20%C2%B7%20IT%20Security%20%C2%B7%20Linux%20User&descAlignY=58&descSize=16" alt="Robby Saiful Rahman banner" />
+
+<br>
 
 <a href="https://www.linkedin.com/in/robbysaifulrahman/">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
@@ -67,12 +56,6 @@ Website services and a rental website catalogue for local businesses in Lebak, I
 <div align="center">
 
 <img src="https://skillicons.dev/icons?i=ts,js,php,python,bash,react,nextjs,tailwind,vite,threejs,nodejs,express,fastapi,laravel,postgres,mysql,redis,supabase,linux,docker,git,nginx,cloudflare,vscode,kali&perline=8" alt="TypeScript, JavaScript, PHP, Python, Bash, React, Next.js, Tailwind CSS, Vite, Three.js, Node.js, Express, FastAPI, Laravel, PostgreSQL, MySQL, Redis, Supabase, Linux, Docker, Git, Nginx, Cloudflare, VS Code, Kali Linux" />
-
-<img src="https://img.shields.io/badge/Wireshark-111827?style=for-the-badge" alt="Wireshark" /> <img src="https://img.shields.io/badge/Burp%20Suite-111827?style=for-the-badge" alt="Burp Suite" /> <img src="https://img.shields.io/badge/Nmap-111827?style=for-the-badge" alt="Nmap" /> <img src="https://img.shields.io/badge/OWASP%20ZAP-111827?style=for-the-badge" alt="OWASP ZAP" />
-
-<img src="https://img.shields.io/badge/Metasploit-111827?style=for-the-badge" alt="Metasploit" /> <img src="https://img.shields.io/badge/Fail2ban-111827?style=for-the-badge" alt="Fail2ban" /> <img src="https://img.shields.io/badge/UFW-111827?style=for-the-badge" alt="UFW" /> <img src="https://img.shields.io/badge/ModSecurity-111827?style=for-the-badge" alt="ModSecurity" />
-
-SIEM: <img src="https://img.shields.io/badge/Wazuh-111827?style=for-the-badge" alt="Wazuh" /> <img src="https://img.shields.io/badge/Splunk-111827?style=for-the-badge" alt="Splunk" /> <img src="https://img.shields.io/badge/ELK%20Stack-111827?style=for-the-badge" alt="ELK Stack" /> <img src="https://img.shields.io/badge/Graylog-111827?style=for-the-badge" alt="Graylog" />
 
 </div>
 
